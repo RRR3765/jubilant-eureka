@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Elego Projects Game Building Basics teaches kids to build and play Snake, Ping Pong, and Dino Run with easy code puzzles." />
+  <title>Elego Projects Game Building Basics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-row">
+      <div class="brand-badge" aria-hidden="true">EP</div>
+      <div>
+        <p class="tiny-title">ELEGO PROJECTS</p>
+        <h1>Game Building Basics</h1>
+      </div>
+    </div>
+    <p class="welcome-text">Pick a game. Fill the little code blanks. Then play what you made! 🎮</p>
+  </header>
+
+  <nav id="gameNav" class="game-picker" aria-label="Pick a game"></nav>
+
+  <main class="page-wrap">
+    <section class="lesson-hero">
+      <div class="hero-icon" id="heroIcon">🐍</div>
+      <div>
+        <p class="step-label">YOUR GAME</p>
+        <h2 id="lessonTitle">Make a Snake Game</h2>
+        <p id="lessonDescription"></p>
+      </div>
+      <button id="readBtn" class="big-button yellow" type="button">🔊 Read to me</button>
+    </section>
+
+    <div class="steps-bar" aria-label="Lesson steps">
+      <div><span>1</span> Pick words</div>
+      <div><span>2</span> Check code</div>
+      <div><span>3</span> Play!</div>
+    </div>
+
+    <section class="main-grid">
+      <div class="build-side">
+        <article class="card code-card">
+          <div class="card-heading">
+            <div>
+              <p class="step-label">STEP 1</p>
+              <h3>Fill the code blanks</h3>
+            </div>
+            <div class="star-progress" aria-label="Lesson progress">
+              <span id="progressStars">☆☆☆☆☆</span>
+              <small id="progressText">0 of 5</small>
+            </div>
+          </div>
+
+          <div class="kid-tip">
+            <span aria-hidden="true">☝️</span>
+            <p><strong>Tap each box</strong> and pick the word that fits. You do not need to type!</p>
+          </div>
+
+          <div id="codeEditor" class="code-puzzles" aria-label="Code puzzles"></div>
+
+          <div class="button-row">
+            <button id="checkCodeBtn" class="big-button green" type="button">✅ Check my code</button>
+            <button id="revealBtn" class="big-button purple" type="button">👀 Help me with one</button>
+            <button id="resetLessonBtn" class="text-button" type="button">Start over</button>
+          </div>
+          <div id="codeStatus" class="friendly-status" role="status">Pick an answer for every blank.</div>
+        </article>
+
+        <article class="card learn-card">
+          <p class="step-label">WHAT DID I LEARN?</p>
+          <h3 id="lessonGoal">Little code can make big things happen!</h3>
+          <div id="conceptChips" class="concept-chips"></div>
+        </article>
+      </div>
+
+      <div class="play-side">
+        <article class="card game-card">
+          <div class="card-heading">
+            <div>
+              <p class="step-label">STEP 3</p>
+              <h3>Play your game</h3>
+            </div>
+            <span id="previewBadge" class="game-badge locked">🔒 Finish code</span>
+          </div>
+
+          <div class="game-frame">
+            <canvas id="gameCanvas" width="760" height="460" aria-label="Playable game"></canvas>
+            <div id="canvasOverlay" class="canvas-overlay">
+              <div class="overlay-emoji">🧩</div>
+              <h4>Build it first!</h4>
+              <p>Get all 5 code answers right to open your game.</p>
+            </div>
+          </div>
+
+          <div class="game-buttons">
+            <button id="startGameBtn" class="big-button green" type="button" disabled>▶ Play</button>
+            <button id="pauseGameBtn" class="big-button yellow" type="button" disabled>⏸ Pause</button>
+            <button id="restartGameBtn" class="big-button purple" type="button" disabled>↻ Again</button>
+          </div>
+
+          <div id="touchControls" class="touch-controls" aria-label="Game controls"></div>
+          <p id="controlHelp" class="control-help"></p>
+        </article>
+
+        <article class="card cheer-card">
+          <div class="cheer-emoji">⭐</div>
+          <div>
+            <p class="step-label">REMEMBER</p>
+            <h3>Mistakes help your brain grow!</h3>
+            <p>Try, check, fix, and try again. That is what real game makers do.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
